@@ -1,42 +1,67 @@
 # Abdullah Alatrash
 
-**Senior Software Engineer · Mobile, Web & Backend**
+**Senior Software Engineer & Tech Lead · Mobile, Web & Backend**
 
-I’m a senior mobile engineer and tech lead with 5+ years of experience delivering production software. I build Flutter and native Android apps, React and Next.js web products, and backend services with NestJS, Laravel, and FastAPI.
+I build Flutter and native Android apps, React and Next.js web products, and NestJS backend services. I have 5+ years of experience taking features from architecture and API design through testing and release.
 
-[Portfolio](https://abdullah-alatrash-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com) · Open to remote roles and relocation
+Open to remote roles and relocation. **[View portfolio](https://abdullah-alatrash-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
 
 ![Illustration of a mobile app, web dashboard, and connected backend services](assets/profile-banner.webp)
 
-## Engineering impact
+| Production delivery | Mobile performance | Platform reuse |
+| :--- | :--- | :--- |
+| **13+ apps delivered** for Android and iOS | **40% fewer frame drops** on lower-end Android devices | **30% less development time** across recurring product work |
 
-- **Delivered 13+ production apps for Android and iOS**, from architecture and testing through CI/CD, signing, store submission, and post-release diagnostics.
-- **Reduced frame drops by 40% at SWB AI** by profiling Flutter on lower-end Android devices and improving rendering, rebuilds, and caching.
-- **Cut development time by 30% at Tech Innovations** by reusing modular Flutter architecture and shared components across recurring product work.
+## Featured work
 
-## Selected projects
+### Captain Car and Lbetak
 
-### Mobile and desktop
+**Captain Car** gives delegates a right-to-left web dashboard for reviewing balances, commissions, and driver collections. **Lbetak** gives customers a mobile storefront for browsing products and ordering delivery.
 
-- **[Alnassan](https://github.com/oiu85/alnassan-Islamic-flutter-app)** and **[Seraj Aldeen](https://github.com/oiu85/Seraj-Aldeen-Islamic-flutter-app)** — Flutter apps for Islamic education with audio and video libraries, digital books, and global search. Both use feature modules and BLoC.
-- **[PharmaMed](https://github.com/oiu85/Ecommerce-flutter-app-Pharmacy)** — A Flutter pharmacy storefront with product discovery, cart and checkout, and delivery tracking.
-- **[TOON Converter](https://github.com/oiu85/toon-converter-windows-applicarion)** — A Flutter desktop utility for Windows that converts JSON and text to Token-Oriented Object Notation and supports conversion back to JSON.
+<p>
+  <a href="assets/captain-car-dashboard.webp"><img src="assets/captain-car-dashboard.webp" width="75%" alt="Captain Car delegate dashboard with mock balances and recent collections" /></a>
+  <a href="assets/lbetak-storefront.webp"><img src="assets/lbetak-storefront.webp" width="22%" alt="Lbetak mobile storefront showing product categories and prices" /></a>
+</p>
 
-### Web and backend
+### Portfolio and CMS
 
-- **[Portfolio and CMS](https://github.com/oiu85/abdullah-portflio-nextJs)** — A Next.js and TypeScript monorepo with a public website, an admin dashboard for editing content, and Supabase/PostgreSQL persistence.
-- **[WarehouseX mobile app](https://github.com/oiu85/wearhouseX_flutter_app)** and **[inventory dashboard](https://github.com/oiu85/invintory-mangment-web-dashboard)** — A Flutter app and React dashboard for warehouse stock, stock assignments to drivers, and sales.
-- **[Imagenz](https://github.com/oiu85/imagenz_flutter_app)** · **[Laravel backend](https://github.com/oiu85/imagenz_backend)** — A Flutter image-generation app and a Laravel 12 backend repository.
+A Next.js and TypeScript monorepo with separate apps for a public portfolio and a content-management dashboard. The apps use Supabase and PostgreSQL for persistence.
+
+[Live site](https://abdullah-alatrash-portfolio.vercel.app) · [Source code](https://github.com/oiu85/abdullah-portflio-nextJs)
+
+### WarehouseX and inventory dashboard
+
+A Flutter client and React dashboard for viewing warehouse stock, assigning stock to drivers, and reviewing sales.
+
+[Flutter client](https://github.com/oiu85/wearhouseX_flutter_app) · [React dashboard](https://github.com/oiu85/invintory-mangment-web-dashboard)
+
+### Alnassan and Seraj Aldeen
+
+Two modular Flutter applications for Islamic education. Both use BLoC and include searchable audio, video, and book libraries.
+
+[Alnassan source code](https://github.com/oiu85/alnassan-Islamic-flutter-app) · [Seraj Aldeen source code](https://github.com/oiu85/Seraj-Aldeen-Islamic-flutter-app)
+
+<details>
+<summary>More public projects</summary>
+
+- [PharmaMed](https://github.com/oiu85/Ecommerce-flutter-app-Pharmacy) is a Flutter pharmacy storefront with product search, checkout, and order tracking.
+- [TOON Converter](https://github.com/oiu85/toon-converter-windows-applicarion) is a Flutter utility for Windows that converts JSON and text to Token-Oriented Object Notation.
+- [Imagenz](https://github.com/oiu85/imagenz_flutter_app) is a Flutter image-generation client with a [Laravel 12 backend](https://github.com/oiu85/imagenz_backend).
+
+</details>
+
+## Production experience
+
+- **SWB AI** · Led Flutter and Android architecture, code reviews, and mentoring. Used Flutter DevTools to trace costly rebuilds and rendering issues.
+- **Independent engineering** · Owned testing, signing, CI/CD, store submission, and post-release diagnostics. Migrated legacy banking logic to Flutter without downtime.
+- **Tech Innovations** · Led delivery of enterprise chat and live tracking. Standardized shared Flutter modules and UI components for reuse across products.
 
 ## Technical focus
 
-| Area | Tools and experience |
-| --- | --- |
-| **Mobile** | Flutter, Dart, Kotlin, Jetpack Compose, BLoC, Riverpod, Clean Architecture, native integrations, and offline sync |
-| **Web** | React, Next.js, TypeScript, and administrative dashboards |
-| **Backend** | NestJS, Node.js, Laravel, FastAPI, REST, PostgreSQL, Supabase, and Redis |
-| **Realtime and delivery** | WebSockets, Socket.IO, MQTT, Firebase, GitHub Actions, and automated testing |
-| **Applied AI** | OpenAI APIs, RAG, hybrid retrieval, speech-to-text, and ML Kit |
+- **Mobile** · Flutter, Dart, Kotlin, Jetpack Compose, BLoC, Riverpod, platform channels, and offline sync with Drift/SQLite.
+- **Web** · React, Next.js, and TypeScript for customer-facing sites and admin dashboards.
+- **Backend** · NestJS, Node.js, Laravel, and FastAPI. REST APIs, PostgreSQL, Supabase row-level security, and Redis.
+- **Realtime and applied AI** · WebSockets, Socket.IO, MQTT, Firebase, retrieval-augmented generation, and speech-to-text.
 
 ## GitHub contributions
 
