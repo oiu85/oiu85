@@ -2,62 +2,30 @@
 
 **Senior Software Engineer & Tech Lead · Mobile, Web & Backend**
 
-I have 5+ years of experience leading mobile apps, web products, and backend services from architecture and API design through testing and release.
+**Aleppo, Syria** · Open to remote roles and relocation
 
-Open to remote roles and relocation. **[View portfolio](https://abdullah-alatrash-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
+**Phone** [+963 951 752 146](tel:+963951752146) · **Email** [abdullahalatrash.dev@gmail.com](mailto:abdullahalatrash.dev@gmail.com)
+
+[Portfolio](https://abdullah-alatrash-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5)
+
+I’ve built **50+ projects across mobile apps, websites, and backend services**. I have 5+ years of experience leading software from architecture and API design through testing, release, and production support.
+
+## Achievements
+
+- **#2 in Syria by total GitHub contributions.** The independent Top GitHub Users leaderboard recorded 6,424 contributions for my account in its November 6, 2026 snapshot. [View the ranking](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
+- **First in my graduating class.** B.Sc. in Computer Science, Ebla Private University, 2025.
 
 ![Mobile engineering with Flutter and Android, web development with React and Next.js, and backend engineering with NestJS and Laravel](assets/engineering-hero.webp)
 
-## 🏆 #2 in Syria by total GitHub contributions
+## Engineering results
 
-**6,424 total contributions** in the November 6, 2026 snapshot. [Top GitHub Users leaderboard](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
-
-| Production delivery | Mobile performance | Platform reuse |
-| :--- | :--- | :--- |
-| **13+ apps delivered** for Android and iOS | **40% fewer frame drops** on lower-end Android devices | **30% less development time** across recurring product work |
-
-## Featured work
-
-### Captain Car and Lbetak
-
-**Captain Car** gives delegates a right-to-left web dashboard for reviewing balances, commissions, and driver collections. **Lbetak** gives customers a mobile storefront for browsing products and ordering delivery.
-
-### Portfolio and CMS
-
-A Next.js and TypeScript monorepo with separate apps for a public portfolio and a content-management dashboard. The apps use Supabase and PostgreSQL for persistence.
-
-[Live site](https://abdullah-alatrash-portfolio.vercel.app) · [Source code](https://github.com/oiu85/abdullah-portflio-nextJs)
-
-### WarehouseX and inventory dashboard
-
-A Flutter client and React dashboard for viewing warehouse stock, assigning stock to drivers, and reviewing sales.
-
-[Flutter client](https://github.com/oiu85/wearhouseX_flutter_app) · [React dashboard](https://github.com/oiu85/invintory-mangment-web-dashboard)
-
-### Alnassan and Seraj Aldeen
-
-Two modular Flutter applications for Islamic education. Both use BLoC and include searchable audio, video, and book libraries.
-
-[Alnassan source code](https://github.com/oiu85/alnassan-Islamic-flutter-app) · [Seraj Aldeen source code](https://github.com/oiu85/Seraj-Aldeen-Islamic-flutter-app)
-
-<details>
-<summary>More public projects</summary>
-
-- [PharmaMed](https://github.com/oiu85/Ecommerce-flutter-app-Pharmacy) is a Flutter pharmacy storefront with product search, checkout, and order tracking.
-- [TOON Converter](https://github.com/oiu85/toon-converter-windows-applicarion) is a Flutter utility for Windows that converts JSON and text to Token-Oriented Object Notation.
-- [Imagenz](https://github.com/oiu85/imagenz_flutter_app) is a Flutter image-generation client with a [Laravel 12 backend](https://github.com/oiu85/imagenz_backend).
-
-</details>
-
-## Production experience
-
-- **SWB AI** · Led Flutter and Android architecture, code reviews, and mentoring. Used Flutter DevTools to trace costly rebuilds and rendering issues.
-- **Independent engineering** · Owned testing, signing, CI/CD, store submission, and post-release diagnostics. Migrated legacy banking logic to Flutter without downtime.
-- **Tech Innovations** · Led delivery of enterprise chat and live tracking. Standardized shared Flutter modules and UI components for reuse across products.
+- **40% fewer frame drops** on lower-end Android devices at SWB AI after profiling Flutter rendering and reducing unnecessary rebuilds.
+- **30% less development time** across recurring work at Tech Innovations after standardizing reusable Flutter modules and UI components.
+- **Zero-downtime migration** of legacy banking logic to Flutter while preserving data.
 
 ## Technical focus
 
-- **Mobile** · Flutter, Dart, Kotlin, Jetpack Compose, BLoC, Riverpod, platform channels, and offline sync with Drift/SQLite.
-- **Web** · React, Next.js, and TypeScript for customer-facing sites and admin dashboards.
-- **Backend** · NestJS, Node.js, Laravel, and FastAPI. REST APIs, PostgreSQL, Supabase row-level security, and Redis.
-- **Realtime and applied AI** · WebSockets, Socket.IO, MQTT, Firebase, retrieval-augmented generation, and speech-to-text.
+- **Mobile** · Flutter, Dart, Kotlin, Jetpack Compose, BLoC, and Riverpod. Native integrations, offline sync, and App Store and Google Play releases.
+- **Web** · React, Next.js, and TypeScript for customer-facing sites and operational dashboards.
+- **Backend** · NestJS, Node.js, Laravel, and FastAPI. REST APIs, PostgreSQL, Redis, and Supabase row-level security.
+- **Realtime and applied AI** · WebSockets, MQTT, Firebase, retrieval-augmented generation, and speech-to-text.
