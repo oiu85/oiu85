@@ -2,15 +2,15 @@
 
 **Senior Software Engineer & Tech Lead · Mobile, Web & Backend**
 
-I build Flutter and native Android apps, React and Next.js web products, and NestJS backend services. I have 5+ years of experience taking features from architecture and API design through testing and release.
-
-> 🏆 **#2 in Syria by total GitHub contributions**
->
-> 6,424 contributions in the November 6, 2026 snapshot. [Top GitHub Users leaderboard](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
+I have 5+ years of experience leading mobile apps, web products, and backend services from architecture and API design through testing and release.
 
 Open to remote roles and relocation. **[View portfolio](https://abdullah-alatrash-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
 
-![Illustration of a mobile app, web dashboard, and connected backend services](assets/profile-banner.webp)
+![Mobile engineering with Flutter and Android, web development with React and Next.js, and backend engineering with NestJS and Laravel](assets/engineering-hero.webp)
+
+## 🏆 #2 in Syria by total GitHub contributions
+
+**6,424 total contributions** in the November 6, 2026 snapshot. [Top GitHub Users leaderboard](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
 
 | Production delivery | Mobile performance | Platform reuse |
 | :--- | :--- | :--- |
@@ -21,11 +21,6 @@ Open to remote roles and relocation. **[View portfolio](https://abdullah-alatras
 ### Captain Car and Lbetak
 
 **Captain Car** gives delegates a right-to-left web dashboard for reviewing balances, commissions, and driver collections. **Lbetak** gives customers a mobile storefront for browsing products and ordering delivery.
-
-<p>
-  <a href="assets/captain-car-dashboard.webp"><img src="assets/captain-car-dashboard.webp" width="75%" alt="Captain Car delegate dashboard with mock balances and recent collections" /></a>
-  <a href="assets/lbetak-storefront.webp"><img src="assets/lbetak-storefront.webp" width="22%" alt="Lbetak mobile storefront showing product categories and prices" /></a>
-</p>
 
 ### Portfolio and CMS
 
