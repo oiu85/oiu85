@@ -4,6 +4,10 @@
 
 I build Flutter and native Android apps, React and Next.js web products, and NestJS backend services. I have 5+ years of experience taking features from architecture and API design through testing and release.
 
+> 🏆 **#2 in Syria by total GitHub contributions**
+>
+> 6,424 contributions in the November 6, 2026 snapshot. [Top GitHub Users leaderboard](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
+
 Open to remote roles and relocation. **[View portfolio](https://abdullah-alatrash-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
 
 ![Illustration of a mobile app, web dashboard, and connected backend services](assets/profile-banner.webp)
