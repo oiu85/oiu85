@@ -1,29 +1,46 @@
 # Abdullah Alatrash
 
-**Senior Software Engineer & Tech Lead · Mobile, Web & Backend**
+**Senior Software Engineer · Software Architecture & Technical Leadership**
 
-**Aleppo, Syria** · Open to remote roles and relocation
+I design and lead software delivery across mobile clients, web applications, and backend services. I turn requirements into workflows, API contracts, and data models, then carry the work through testing, deployment, and production support.
 
-**Phone** [+963 951 752 146](tel:+963951752146) · **Email** [abdullahalatrash.dev@gmail.com](mailto:abdullahalatrash.dev@gmail.com)
+**[Portfolio](https://abdullah-alatrash.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
 
-[Portfolio](https://abdullah-alatrash-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5)
+## Engineering focus
 
-I’ve built **50+ projects across mobile apps, websites, and backend services**. I have 5+ years of experience leading software from architecture and API design through testing, release, and production support.
+- **Product architecture.** I design systems for people with different roles, with clear boundaries between client apps, back-office workflows, APIs, and data access. I use database transactions for operations that must succeed or fail together and put authorization checks where the data is accessed.
+- **Real-time and mobile reliability.** I define which component owns the state, how clients recover after a disconnect, and what remains usable offline. I profile rendering, memory, and network behavior on devices people actually use.
+- **Technical leadership and delivery.** I lead design and code reviews, mentor engineers, and turn architecture decisions into testable delivery criteria. I use shared modules, automated checks, and repeatable release workflows to keep changes manageable.
 
-## Achievements
+I start with the business rules and choose the simplest design that preserves them. I add a queue, cache, or service boundary when it has a clear operational purpose. I treat data integrity, recovery paths, and the ability to change the system as part of the design.
 
-- **#2 in Syria by total GitHub contributions.** The independent Top GitHub Users leaderboard recorded 6,424 contributions for my account in its November 6, 2026 snapshot. [View the ranking](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
-- **First in my graduating class.** B.Sc. in Computer Science, Ebla Private University, 2025.
+## Selected engineering work
 
-## Engineering results
+### Real-time coordination · Tonight TV
 
-- **40% fewer frame drops** on lower-end Android devices at SWB AI after profiling Flutter rendering and reducing unnecessary rebuilds.
-- **30% less development time** across recurring work at Tech Innovations after standardizing reusable Flutter modules and UI components.
-- **Zero-downtime migration** of legacy banking logic to Flutter while preserving data.
+Synchronizes playback across browsers with different clocks and network conditions. PostgreSQL owns versioned playback state, clients compensate for clock skew, and database policies restrict real-time room access to members. Database tests cover concurrent playback updates and room access. [Source code](https://github.com/oiu85/tonight_tv)
 
-## Technical focus
+### Inventory and dispatch · Warehouse operations
 
-- **Mobile** · Flutter, Dart, Kotlin, Jetpack Compose, BLoC, and Riverpod. Native integrations, offline sync, and App Store and Google Play releases.
-- **Web** · React, Next.js, and TypeScript for customer-facing sites and operational dashboards.
-- **Backend** · NestJS, Node.js, Laravel, and FastAPI. REST APIs, PostgreSQL, Redis, and Supabase row-level security.
-- **Realtime and applied AI** · WebSockets, MQTT, Firebase, retrieval-augmented generation, and speech-to-text.
+Coordinates warehouse stock, driver allocations, and stock orders across a Laravel API and a React dashboard. Order updates use transactions and row locks to protect stock records when operations overlap. Status events notify downstream clients of changes. [API](https://github.com/oiu85/invinetory-peoject-) · [Dashboard](https://github.com/oiu85/invintory-mangment-web-dashboard)
+
+### Applied AI · Imagenz
+
+Manages asynchronous image generation through job creation, provider polling, and result storage. Provider and storage adapters keep external integrations separate from job orchestration. [Backend source](https://github.com/oiu85/imagenz_backend)
+
+### Cross-platform media · Seraj Aldeen
+
+A Flutter app with audio, video, and book libraries. Feature modules separate search, playback, and library workflows. Platform-specific storage and permissions handle differences in downloading on Android and iOS. [Source code](https://github.com/oiu85/Seraj-Aldeen-Islamic-flutter-app)
+
+## Technical practice
+
+- **Mobile and native** · Flutter and Dart for cross-platform delivery. Kotlin and Jetpack Compose for Android integrations, with local persistence, rendering diagnostics, and app-store releases.
+- **Web and APIs** · TypeScript, React, and Next.js for product interfaces and operational dashboards. NestJS and Node.js, Laravel, and Python with FastAPI for APIs and background processing.
+- **Data and real-time systems** · PostgreSQL, Prisma, Supabase, and Redis. Schema migrations, row-level policies, WebSockets, MQTT, and queued work.
+- **Applied AI** · Language model integration, retrieval, and speech-to-text.
+- **Quality and delivery** · Unit and integration tests, Docker, GitHub Actions, and release automation.
+
+## Recognition and education
+
+- **Ranked #2 in Syria by total GitHub contributions** in the independent Top GitHub Users snapshot of **November 6, 2026**, with 6,424 contributions recorded. [Leaderboard snapshot](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
+- **B.Sc. in Computer Science**, Ebla Private University, 2025.
