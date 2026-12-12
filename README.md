@@ -20,6 +20,8 @@ Selected work from my own products and the teams I’ve worked with. The source 
 
 I contributed to the passenger app, driver app, and delegate web console. The product connects ride requests with driver workflows and gives operations staff tools to manage day-to-day dispatch.
 
+[Passenger app on Google Play](https://play.google.com/store/apps/details?id=com.elkood.elcaptainusers) · [Driver app on Google Play](https://play.google.com/store/apps/details?id=elkood.elcaptain_driver) · [Passenger app on the App Store](https://apps.apple.com/us/app/captain-car-taxi-order/id6477762030)
+
 ### Lbetak · Local commerce and delivery
 
 I contributed to the customer, merchant, and courier apps. Each app handles a different stage of the order, from browsing and checkout to preparation, pickup, and delivery.
@@ -27,6 +29,24 @@ I contributed to the customer, merchant, and courier apps. Each app handles a di
 ### Bawaba · Owner and CEO
 
 I own Bawaba and serve as its CEO. I also work across the mobile app, storefront, admin dashboard, and backend API. The platform brings product discovery, ordering, and store management together.
+
+[Bawaba storefront](https://shop.bawaba.store/ar)
+
+### Bostani Charity · Community fundraising
+
+A community-service app where supporters can browse campaigns, make donations, and follow fundraising progress. [Google Play](https://play.google.com/store/apps/details?id=com.bostani.charity)
+
+### SWB Academy · Online learning
+
+A learning app with course browsing, progress tracking, and downloadable lessons for offline study. [Google Play](https://play.google.com/store/apps/details?id=com.swb.academy)
+
+### Seraj Aldeen · Islamic education
+
+An Islamic education app with audio and video lectures, a book library, and search across its collections. [Google Play](https://play.google.com/store/apps/details?id=com.swbai.serajaldeen)
+
+### SWB Accounting · Business finance
+
+A financial management app for tracking transactions and managing accountant accounts and business records. [Google Play](https://play.google.com/store/apps/details?id=com.swb.swb_accounter.staging)
 
 ### Store · Commerce operations
 
