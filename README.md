@@ -6,33 +6,49 @@ I build products that connect customer-facing apps, staff workflows, and the ser
 
 [Portfolio](https://abdullah-alatrash.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
 
+**Phone** +963996094461
+
 ![Ranked #2 in Syria by total GitHub contributions](assets/syria-ranking.svg)
 
 **6,424 total contributions** in the **November 6, 2026** snapshot of the independent Top GitHub Users leaderboard. [Verify the ranking](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
 
 ## Organization projects
 
-I worked on these products with engineering teams at SWB AI and other organizations. Their source repositories are private.
+Selected work from my own products and the teams I’ve worked with. The source repositories are private.
 
-### My Car · Mobility and dispatch
+### Captain Car · Ride booking and dispatch
 
-Contributed to the passenger app, driver app, and delegate web console, covering ride requests, driver workflows, and day-to-day operations.
+I contributed to the passenger app, driver app, and delegate web console. The product connects ride requests with driver workflows and gives operations staff tools to manage day-to-day dispatch.
 
 ### Lbetak · Local commerce and delivery
 
-Contributed to the customer, merchant, and courier apps. The three apps serve different parts of the same order, from browsing and ordering to preparation, pickup, and delivery.
+I contributed to the customer, merchant, and courier apps. Each app handles a different stage of the order, from browsing and checkout to preparation, pickup, and delivery.
 
-### Bawaba · Mobile, web, and backend
+### Bawaba · Owner and CEO
 
-Contributed across the mobile app, website, admin dashboard, and backend API. This work spanned user-facing workflows and the tools staff use to manage them.
+I own Bawaba and serve as its CEO. I also work across the mobile app, storefront, admin dashboard, and backend API. The platform brings product discovery, ordering, and store management together.
 
-### Marketplace and operations platforms
+### Store · Commerce operations
 
-Contributed to additional private platforms across client-facing web apps, admin dashboards, and backend services, with work involving role-based access and background processing.
+I built backend services and an admin dashboard for managing the catalog, inventory, and orders, with role-based access for staff workflows.
 
-## How I engineer
+### Voice AI and RAG
 
-- **Architecture and ownership.** I turn product requirements into workflows, API contracts, and data models. I define where business rules live, how access is enforced, and how the system should recover when a dependency fails.
-- **Mobile and real-time systems.** I build with Flutter, Dart, Kotlin, and Jetpack Compose. I handle native integrations, local persistence, and reconnect behavior, and profile rendering and memory on real devices.
-- **Web, backend, and applied AI.** I build operational interfaces with React and Next.js and backend services with NestJS, Laravel, and FastAPI. My work includes PostgreSQL migrations, Redis-backed queues, WebSockets, and retrieval for AI features.
-- **Technical leadership and delivery.** I lead design and code reviews, mentor engineers, and translate decisions into testable acceptance criteria. I use automated checks and repeatable release workflows to carry changes into production.
+I build voice interfaces that transcribe questions, retrieve relevant material, and generate answers grounded in that material. I use reranking and answer checks to improve relevance, and speech synthesis when the product needs a spoken response.
+
+## Engineering quality and problem-solving
+
+- **Architecture and planning.** I turn business rules into workflows, API contracts, and data models. I break delivery into testable milestones and plan for authorization, data integrity, and recovery before implementation.
+- **Production code.** I build mobile apps with Flutter, Kotlin, and Jetpack Compose, web products with React and Next.js, and services with NestJS, Laravel, and FastAPI. I use clear module boundaries, typed contracts, automated tests, and repeatable migrations to keep systems maintainable.
+- **Diagnosing hard problems.** I reproduce failures, trace the affected path, and measure the bottleneck before choosing a fix. On mobile, that includes profiling rendering and memory on real devices. In real-time systems, I focus on state ownership and recovery after reconnects.
+- **Token-efficient AI engineering.** I give coding agents bounded tasks, retrieve only the relevant code and documentation, and use structured outputs where they help. I verify changes through review and tests. For AI products, I budget model context and check retrieval and response quality.
+
+## Technical leadership and release delivery
+
+I set technical direction, clarify who owns each workstream, and review risky decisions early. I mentor engineers through design and code reviews, set testable acceptance criteria, and coordinate releases so the team can deliver consistently.
+
+I’ve shipped production Android and iOS apps to Google Play and the App Store. My release work covers testing, signing, CI/CD, store submission, and post-release diagnostics.
+
+## Education
+
+**First in my final year** · B.Sc. in Computer Science, Ebla Private University (2025).
