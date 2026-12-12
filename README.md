@@ -15,8 +15,6 @@ I’ve built **50+ projects across mobile apps, websites, and backend services**
 - **#2 in Syria by total GitHub contributions.** The independent Top GitHub Users leaderboard recorded 6,424 contributions for my account in its November 6, 2026 snapshot. [View the ranking](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
 - **First in my graduating class.** B.Sc. in Computer Science, Ebla Private University, 2025.
 
-![Mobile engineering with Flutter and Android, web development with React and Next.js, and backend engineering with NestJS and Laravel](assets/engineering-hero.webp)
-
 ## Engineering results
 
 - **40% fewer frame drops** on lower-end Android devices at SWB AI after profiling Flutter rendering and reducing unnecessary rebuilds.
