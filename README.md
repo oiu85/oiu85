@@ -2,45 +2,37 @@
 
 **Senior Software Engineer · Software Architecture & Technical Leadership**
 
-I design and lead software delivery across mobile clients, web applications, and backend services. I turn requirements into workflows, API contracts, and data models, then carry the work through testing, deployment, and production support.
+I build products that connect customer-facing apps, staff workflows, and the services behind them. My work spans mobile, web, and backend engineering, from deciding how a system should behave to shipping and supporting it.
 
-**[Portfolio](https://abdullah-alatrash.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
+[Portfolio](https://abdullah-alatrash.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
 
-## Engineering focus
+![Ranked #2 in Syria by total GitHub contributions](assets/syria-ranking.svg)
 
-- **Product architecture.** I design systems for people with different roles, with clear boundaries between client apps, back-office workflows, APIs, and data access. I use database transactions for operations that must succeed or fail together and put authorization checks where the data is accessed.
-- **Real-time and mobile reliability.** I define which component owns the state, how clients recover after a disconnect, and what remains usable offline. I profile rendering, memory, and network behavior on devices people actually use.
-- **Technical leadership and delivery.** I lead design and code reviews, mentor engineers, and turn architecture decisions into testable delivery criteria. I use shared modules, automated checks, and repeatable release workflows to keep changes manageable.
+**6,424 total contributions** in the **November 6, 2026** snapshot of the independent Top GitHub Users leaderboard. [Verify the ranking](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
 
-I start with the business rules and choose the simplest design that preserves them. I add a queue, cache, or service boundary when it has a clear operational purpose. I treat data integrity, recovery paths, and the ability to change the system as part of the design.
+## Organization projects
 
-## Selected engineering work
+I worked on these products with engineering teams at SWB AI and other organizations. Their source repositories are private.
 
-### Real-time coordination · Tonight TV
+### My Car · Mobility and dispatch
 
-Synchronizes playback across browsers with different clocks and network conditions. PostgreSQL owns versioned playback state, clients compensate for clock skew, and database policies restrict real-time room access to members. Database tests cover concurrent playback updates and room access. [Source code](https://github.com/oiu85/tonight_tv)
+Contributed to the passenger app, driver app, and delegate web console, covering ride requests, driver workflows, and day-to-day operations.
 
-### Inventory and dispatch · Warehouse operations
+### Lbetak · Local commerce and delivery
 
-Coordinates warehouse stock, driver allocations, and stock orders across a Laravel API and a React dashboard. Order updates use transactions and row locks to protect stock records when operations overlap. Status events notify downstream clients of changes. [API](https://github.com/oiu85/invinetory-peoject-) · [Dashboard](https://github.com/oiu85/invintory-mangment-web-dashboard)
+Contributed to the customer, merchant, and courier apps. The three apps serve different parts of the same order, from browsing and ordering to preparation, pickup, and delivery.
 
-### Applied AI · Imagenz
+### Bawaba · Mobile, web, and backend
 
-Manages asynchronous image generation through job creation, provider polling, and result storage. Provider and storage adapters keep external integrations separate from job orchestration. [Backend source](https://github.com/oiu85/imagenz_backend)
+Contributed across the mobile app, website, admin dashboard, and backend API. This work spanned user-facing workflows and the tools staff use to manage them.
 
-### Cross-platform media · Seraj Aldeen
+### Marketplace and operations platforms
 
-A Flutter app with audio, video, and book libraries. Feature modules separate search, playback, and library workflows. Platform-specific storage and permissions handle differences in downloading on Android and iOS. [Source code](https://github.com/oiu85/Seraj-Aldeen-Islamic-flutter-app)
+Contributed to additional private platforms across client-facing web apps, admin dashboards, and backend services, with work involving role-based access and background processing.
 
-## Technical practice
+## How I engineer
 
-- **Mobile and native** · Flutter and Dart for cross-platform delivery. Kotlin and Jetpack Compose for Android integrations, with local persistence, rendering diagnostics, and app-store releases.
-- **Web and APIs** · TypeScript, React, and Next.js for product interfaces and operational dashboards. NestJS and Node.js, Laravel, and Python with FastAPI for APIs and background processing.
-- **Data and real-time systems** · PostgreSQL, Prisma, Supabase, and Redis. Schema migrations, row-level policies, WebSockets, MQTT, and queued work.
-- **Applied AI** · Language model integration, retrieval, and speech-to-text.
-- **Quality and delivery** · Unit and integration tests, Docker, GitHub Actions, and release automation.
-
-## Recognition and education
-
-- **Ranked #2 in Syria by total GitHub contributions** in the independent Top GitHub Users snapshot of **November 6, 2026**, with 6,424 contributions recorded. [Leaderboard snapshot](https://github.com/gayanvoice/top-github-users/blob/e244758893441055aaf8d2ae694688741d91deba/markdown/total_contributions/syria.md)
-- **B.Sc. in Computer Science**, Ebla Private University, 2025.
+- **Architecture and ownership.** I turn product requirements into workflows, API contracts, and data models. I define where business rules live, how access is enforced, and how the system should recover when a dependency fails.
+- **Mobile and real-time systems.** I build with Flutter, Dart, Kotlin, and Jetpack Compose. I handle native integrations, local persistence, and reconnect behavior, and profile rendering and memory on real devices.
+- **Web, backend, and applied AI.** I build operational interfaces with React and Next.js and backend services with NestJS, Laravel, and FastAPI. My work includes PostgreSQL migrations, Redis-backed queues, WebSockets, and retrieval for AI features.
+- **Technical leadership and delivery.** I lead design and code reviews, mentor engineers, and translate decisions into testable acceptance criteria. I use automated checks and repeatable release workflows to carry changes into production.
