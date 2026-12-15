@@ -4,7 +4,7 @@
 
 I build products that connect customer-facing apps, staff workflows, and the services behind them. My work spans mobile, web, and backend engineering, from deciding how a system should behave to shipping and supporting it.
 
-[Portfolio](https://abdullah-alatrash.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
+[Portfolio](https://abdullah.alatrash.site/) · [LinkedIn](https://www.linkedin.com/in/abdullah-alatrash-6b91653b5) · [Email](mailto:abdullahalatrash.dev@gmail.com)
 
 **Phone** +963996094461
 
